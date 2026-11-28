@@ -112,38 +112,38 @@ const Calendar = () => {
   const todayStart = moment().startOf("day").toDate();
 
   const courses: IcsEvent[] = [
-    /*{
-      stamp: { date: new Date("2026-09-30 17:30:00") },
-      start: { date: new Date("2026-09-30 17:30:00") },
-      end: { date: new Date("2025-11-25 18:30:00") },
+    {
+      stamp: { date: new Date("2027-02-16 17:30:00") },
+      start: { date: new Date("2027-02-16 17:30:00") },
+      end: { date: new Date("2027-04-06 18:30:00") },
       summary: "Nybörjarkurs med Joacim och Camilla",
       description:
-        "Kursstart av nybörjarkurs med 8 tillfällen i Lindy Hop där vi går igenom dansens grundsteg, föra- och följateknik samt de vanligaste turerna.",
-      uid: "279608",
-      url: "https://dans.se/lindyhopkalmaroland/shop/new?event=279608&info=1",
+        "Åtta tillfällen där vi går igenom Lindy Hop:ens grundsteg, föra- och följateknik samt de vanligaste turerna.",
+      uid: "301094",
+      url: "https://dans.se/lindyhopkalmaroland/shop/new?event=301094&info=1",
       location:
-        "Systraholmen, Kulturhuset Strömmen, Tullslätten 4, 392 53 Kalmar, Sweden",
+        "Spegelsalen, Kalmar Sportcenter, Smålandsgatan 23, 392 34 Kalmar, Sweden",
       recurrenceRule: {
         frequency: "WEEKLY",
         count: 8,
       },
     },
     {
-      stamp: { date: new Date("2026-09-30 18:45:00") },
-      start: { date: new Date("2026-09-30 18:45:00") },
-      end: { date: new Date("2025-11-25 19:45:00") },
+      stamp: { date: new Date("2027-02-16 18:45:00") },
+      start: { date: new Date("2027-02-16 18:45:00") },
+      end: { date: new Date("2027-04-06 19:45:00") },
       summary: "Fortsättningskurs med Joacim och Camilla",
       description:
-        "Kursstart av fortsättningskurs med 8 tillfällen bygger vi vidare på grundstegen och de grundläggande turerna från nybörjarkursen.",
-      uid: "279609",
-      url: "https://dans.se/lindyhopkalmaroland/shop/new?event=279609&info=1",
+        "Åtta tillfällen där vi bygger vidare på Lindy Hop:ens grundsteg och de grundläggande turerna från nybörjarkursen.",
+      uid: "301095",
+      url: "https://dans.se/lindyhopkalmaroland/shop/new?event=301095&info=1",
       location:
-        "Systraholmen, Kulturhuset Strömmen, Tullslätten 4, 392 53 Kalmar, Sweden",
+        "Spegelsalen, Kalmar Sportcenter, Smålandsgatan 23, 392 34 Kalmar, Sweden",
       recurrenceRule: {
         frequency: "WEEKLY",
         count: 8,
       },
-    },*/
+    },
     /*{
       stamp: { date: new Date("2026-09-13 11:00:00") },
       start: { date: new Date("2026-09-13 11:00:00") },
